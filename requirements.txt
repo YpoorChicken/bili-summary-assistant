@@ -1,0 +1,4 @@
+bilibili-api-python>=17,<18
+aiohttp
+openai
+aiosqlite
