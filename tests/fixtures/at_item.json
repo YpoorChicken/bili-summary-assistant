@@ -1,0 +1,17 @@
+{
+  "id": 100,
+  "at_time": 1700000000,
+  "user": {
+    "mid": 42,
+    "nickname": "测试用户",
+    "avatar": ""
+  },
+  "item": {
+    "business_id": 1,
+    "subject_id": 99,
+    "root_id": 0,
+    "source_id": 77,
+    "source_content": "@袁_野 详细 P2",
+    "uri": "https://www.bilibili.com/video/BV1bqyUz7EPx?p=3"
+  }
+}
